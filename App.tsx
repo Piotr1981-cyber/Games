@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { GAMES, UI_STRINGS } from './constants';
 import { GameType, Language } from './types';
 import MemoryGame from './games/MemoryGame';
@@ -124,6 +125,7 @@ const App: React.FC = () => {
       <footer className="mt-12 p-8 text-center text-slate-400 border-t border-slate-200">
         <p>{t.footer}</p>
       </footer>
+      <Analytics />
     </div>
   );
 };
